@@ -1,0 +1,66 @@
+# =========================
+# ========== UNITY ========
+# =========================
+
+# Thư mục build
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+
+# Thư mục tự sinh
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+
+# Memory Captures
+MemoryCaptures/
+
+# Asset Database v2
+SourceAssets/
+
+# =========================
+# ========== IDE ==========
+# =========================
+
+# Visual Studio
+.vs/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+
+# Rider
+.idea/
+
+# VSCode
+.vscode/
+
+# =========================
+# ========== OS ===========
+# =========================
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# =========================
+# ========== Crash ========
+# =========================
+
+sysinfo.txt
+
+# =========================
+# ========== Android ======
+# =========================
+
+.gradle/
